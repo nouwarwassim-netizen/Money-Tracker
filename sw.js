@@ -1,4 +1,4 @@
-const CACHE='money-tracker-v3-install-direct-2';
+const CACHE='money-tracker-v3-no-zoom-1';
 const FILES=['./','./index.html','./install.html','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(x=>new Request(x,{cache:'reload'})));await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k!==CACHE&&(k.startsWith('money-tracker')||k.startsWith('money-pwa')))await caches.delete(k);await self.clients.claim();})()));
