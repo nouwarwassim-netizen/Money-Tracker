@@ -1,9 +1,9 @@
 {
   "name": "Money Tracker",
   "short_name": "Money Tracker",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/Money-Tracker/",
+  "start_url": "/Money-Tracker/",
+  "scope": "/Money-Tracker/",
   "display": "standalone",
   "background_color": "#101417",
   "theme_color": "#101417",
